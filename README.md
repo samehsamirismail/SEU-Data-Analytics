@@ -1,6 +1,6 @@
 # SEU-Data-Analytics
 
-A proof of concept for Saudi Electronic University (SEU) data analytics, built in 2021. It shows how the university could bring student and staff data from its ERP and student information system (SIS) into a data mart on Azure, model it for analysis and report on the KPIs in the statement of work:
+A proof of concept for SEU data analytics, built in 2021. It shows how the university could bring student and staff data from its ERP and student information system (SIS) into a data mart on Azure, model it for analysis and report on the KPIs in the statement of work:
 
 - Student retention and dropout rates
 - The student journey, from admission to graduation, by education level
