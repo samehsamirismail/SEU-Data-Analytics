@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "department",
+  "position": {
+    "x": 0,
+    "y": 130,
+    "z": 4000,
+    "width": 216,
+    "height": 192,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "pieChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactInstructorRegistration"
+                    }
+                  },
+                  "Property": "Registered Instructors"
+                }
+              },
+              "queryRef": "FactInstructorRegistration.Registered Instructors",
+              "nativeQueryRef": "Registered Instructors"
+            }
+          ]
+        },
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimScientificDepartment"
+                    }
+                  },
+                  "Property": "SCIENTIFIC_DEPARTMENT_NAME"
+                }
+              },
+              "queryRef": "DimScientificDepartment.SCIENTIFIC_DEPARTMENT_NAME",
+              "nativeQueryRef": "SCIENTIFIC_DEPARTMENT_NAME"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Scientific Dept'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

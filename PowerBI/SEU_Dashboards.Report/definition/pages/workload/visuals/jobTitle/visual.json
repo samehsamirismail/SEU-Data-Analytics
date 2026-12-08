@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "jobTitle",
+  "position": {
+    "x": 0,
+    "y": 522,
+    "z": 6000,
+    "width": 216,
+    "height": 192,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "pieChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactInstructorCourse"
+                    }
+                  },
+                  "Property": "Instructors Teaching"
+                }
+              },
+              "queryRef": "FactInstructorCourse.Instructors Teaching",
+              "nativeQueryRef": "Instructors Teaching"
+            }
+          ]
+        },
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimJobTitle"
+                    }
+                  },
+                  "Property": "JOB_TITLE_NAME"
+                }
+              },
+              "queryRef": "DimJobTitle.JOB_TITLE_NAME",
+              "nativeQueryRef": "JOB_TITLE_NAME"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Job Title'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
