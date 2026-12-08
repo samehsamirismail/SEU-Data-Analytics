@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "academicYear",
+  "position": {
+    "x": 0,
+    "y": 522,
+    "z": 8000,
+    "width": 256,
+    "height": 192,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "pieChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStudentRegistration"
+                    }
+                  },
+                  "Property": "Registered Students"
+                }
+              },
+              "queryRef": "FactStudentRegistration.Registered Students",
+              "nativeQueryRef": "Registered Students"
+            }
+          ]
+        },
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimUniversityYear"
+                    }
+                  },
+                  "Property": "UNIVERSITY_YEAR_NAME"
+                }
+              },
+              "queryRef": "DimUniversityYear.UNIVERSITY_YEAR_NAME",
+              "nativeQueryRef": "UNIVERSITY_YEAR_NAME"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Academic Year'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

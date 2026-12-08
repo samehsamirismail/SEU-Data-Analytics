@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "dateSlicer",
+  "position": {
+    "x": 156,
+    "y": 44,
+    "z": 2000,
+    "width": 420,
+    "height": 44,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCurriculumDate"
+                    }
+                  },
+                  "Property": "CURRICULUM_DATE"
+                }
+              },
+              "queryRef": "DimCurriculumDate.CURRICULUM_DATE",
+              "nativeQueryRef": "CURRICULUM_DATE"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Between'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

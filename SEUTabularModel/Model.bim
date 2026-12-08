@@ -523,6 +523,11 @@
             "sourceColumn": "CURRICULUM_DATE_SEQNO"
           },
           {
+            "name": "CURRICULUM_DATE",
+            "dataType": "dateTime",
+            "sourceColumn": "CURRICULUM_DATE"
+          },
+          {
             "name": "CURRICULUM_YEAR",
             "dataType": "int64",
             "sourceColumn": "CURRICULUM_YEAR"
@@ -581,6 +586,21 @@
             "name": "DATA_ORIGIN",
             "dataType": "string",
             "sourceColumn": "DATA_ORIGIN"
+          },
+          {
+            "type": "calculated",
+            "name": "Year Quarter Key",
+            "dataType": "int64",
+            "isDataTypeInferred": true,
+            "expression": "DimCurriculumDate[CURRICULUM_YEAR] * 10 + DimCurriculumDate[CURRICULUM_QUARTER]"
+          },
+          {
+            "type": "calculated",
+            "name": "Year Quarter",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "\"Q\" & DimCurriculumDate[CURRICULUM_QUARTER] & \"-\" & DimCurriculumDate[CURRICULUM_YEAR]",
+            "sortByColumn": "Year Quarter Key"
           }
         ],
         "partitions": [
@@ -763,6 +783,13 @@
             "name": "DATA_ORIGIN",
             "dataType": "string",
             "sourceColumn": "DATA_ORIGIN"
+          },
+          {
+            "type": "calculated",
+            "name": "Instructor Name",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "TRIM(FactInstructorInfo[FIRST_NAME]) & \" \" & TRIM(FactInstructorInfo[LAST_NAME])"
           }
         ],
         "partitions": [
@@ -1192,6 +1219,13 @@
               "query": "SELECT * FROM [SEU].[FactInstructorRegistration]",
               "dataSource": "SEU Data Mart"
             }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Registered Instructors",
+            "expression": "DISTINCTCOUNT(FactInstructorRegistration[INSTRUCTOR_SEQNO])",
+            "formatString": "#,0"
           }
         ]
       },

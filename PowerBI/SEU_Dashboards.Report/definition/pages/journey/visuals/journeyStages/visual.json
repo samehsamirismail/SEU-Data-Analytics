@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "journeyStages",
+  "position": {
+    "x": 524,
+    "y": 424,
+    "z": 11000,
+    "width": 756,
+    "height": 292,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStudentYearPass"
+                    }
+                  },
+                  "Property": "Passed Students"
+                }
+              },
+              "queryRef": "FactStudentYearPass.Passed Students",
+              "nativeQueryRef": "Passed Students"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStudentRegistration"
+                    }
+                  },
+                  "Property": "Graduated Students"
+                }
+              },
+              "queryRef": "FactStudentRegistration.Graduated Students",
+              "nativeQueryRef": "Graduated Students"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStudentRegistration"
+                    }
+                  },
+                  "Property": "Registered Students"
+                }
+              },
+              "queryRef": "FactStudentRegistration.Registered Students",
+              "nativeQueryRef": "Registered Students"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Number of students'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

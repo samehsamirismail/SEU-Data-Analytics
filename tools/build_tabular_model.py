@@ -52,6 +52,9 @@ MEASURES = {
         ("Teaching Hours", "SUMX(FactInstructorCourse, RELATED(DimCourse[COURSE_TEACHING_HOURS]))", "#,0"),
         ("Students per Instructor", "DIVIDE([Students in Courses], [Instructors Teaching])", "#,0.0"),
     ],
+    "FactInstructorRegistration": [
+        ("Registered Instructors", "DISTINCTCOUNT(FactInstructorRegistration[INSTRUCTOR_SEQNO])", "#,0"),
+    ],
     "FactStudentAttendance": [
         ("Class Sessions", "COUNTROWS(FactStudentAttendance)", "#,0"),
         ("Attended Sessions",
@@ -60,6 +63,19 @@ MEASURES = {
         ("Attending Students",
          "CALCULATE(DISTINCTCOUNT(FactStudentCourse[STUDENT_AIDM]), "
          "FILTER(FactStudentAttendance, FactStudentAttendance[ATTENDED_INDICATOR] = \"Y\"))", "#,0"),
+    ],
+}
+
+
+# Calculated columns for report labels: (name, data type, DAX, sort-by column or None).
+CALCULATED = {
+    "DimCurriculumDate": [
+        ("Year Quarter Key", "int64", "DimCurriculumDate[CURRICULUM_YEAR] * 10 + DimCurriculumDate[CURRICULUM_QUARTER]", None),
+        ("Year Quarter", "string",
+         "\"Q\" & DimCurriculumDate[CURRICULUM_QUARTER] & \"-\" & DimCurriculumDate[CURRICULUM_YEAR]", "Year Quarter Key"),
+    ],
+    "FactInstructorInfo": [
+        ("Instructor Name", "string", "TRIM(FactInstructorInfo[FIRST_NAME]) & \" \" & TRIM(FactInstructorInfo[LAST_NAME])", None),
     ],
 }
 
@@ -129,6 +145,11 @@ def build():
                 "source": {"type": "query", "query": f"SELECT * FROM [SEU].[{name}]", "dataSource": "SEU Data Mart"},
             }],
         }
+        for col, dtype, expr, sort_by in CALCULATED.get(name, []):
+            calc = {"type": "calculated", "name": col, "dataType": dtype, "isDataTypeInferred": True, "expression": expr}
+            if sort_by:
+                calc["sortByColumn"] = sort_by
+            table["columns"].append(calc)
         if name in MEASURES:
             table["measures"] = [{"name": n, "expression": e, "formatString": f} for n, e, f in MEASURES[name]]
         model_tables.append(table)
