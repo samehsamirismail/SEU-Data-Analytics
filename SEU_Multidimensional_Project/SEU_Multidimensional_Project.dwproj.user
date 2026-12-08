@@ -1,0 +1,29 @@
+<AnalysisServicesUserConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Configurations>
+    <Configuration>
+      <Name>Development</Name>
+      <Options>
+        <UserIDs>
+          <ConfigurationSetting>
+            <Id>sssynapsesqldatasource</Id>
+            <Name>sssynapsesqldatasource</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAvFBY0xegrECcZ7rvJpSs8QAAAAAuAAAAcwBzAHMAeQBuAGEAcABzAGUAcwBxAGwAZABhAHQAYQBzAG8AdQByAGMAZQAAABBmAAAAAQAAIAAAAK6EA9XG/ZTpuydHoQzfW9R5b6ZMPbw4FG+bg7bfzUydAAAAAA6AAAAAAgAAIAAAAPncmGNc3qVH3A6smgqvgIpT4y0AQd2OqktCAWzJHpscIAAAABloTk0C/1xI+Hy2MXnOD/YKVne2c9gGeHsDv6IqzF0mQAAAAEbe3DkbvPX2TijxEM81ubHFpmT0+QxwTlWKXhH15GUymZIsQGzGnMvxnphxoMQoa283w6zer7yWSNaK2e3tiDU=</Value>
+          </ConfigurationSetting>
+        </UserIDs>
+        <UserPasswords>
+          <ConfigurationSetting>
+            <Id>sssynapsesqldatasource</Id>
+            <Name>sssynapsesqldatasource</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAvFBY0xegrECcZ7rvJpSs8QAAAAAuAAAAcwBzAHMAeQBuAGEAcABzAGUAcwBxAGwAZABhAHQAYQBzAG8AdQByAGMAZQAAABBmAAAAAQAAIAAAAGhyCztDRk5oUJYBUCVWbLXkeXtUKHE3rV9FBKvd08poAAAAAA6AAAAAAgAAIAAAAEfaPdsx3T5KKiwx+8NHYy4dp/wFAR1jgUR2SEVdt9oRIAAAAIF24y8I2ntpZxzP7+sR8wLHML0RUdiu5qeXigkSe2wHQAAAABykIO+boSWuawmlnZ2bpJfQ5yk6pqut1SE4mg45eFYLOnKB+kn/sDn2WDIcfYVaCYOoifLMY9YLiw0JmCkil0Y=</Value>
+          </ConfigurationSetting>
+        </UserPasswords>
+        <TargetServer>LPJEDE0219\MSSQLSERVERANAL</TargetServer>
+        <TargetDatabase>SEU_Multidimensional_Project</TargetDatabase>
+        <StartObject>
+          <ObjectId></ObjectId>
+          <ObjectType>Current</ObjectType>
+        </StartObject>
+      </Options>
+    </Configuration>
+  </Configurations>
+</AnalysisServicesUserConfiguration>

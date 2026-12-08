@@ -1,0 +1,161 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="4c070c7e-c876-481c-8eb9-6ffa09bcd3dc" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Fact Student Info</ID>
+  <Name>Fact Student Info</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="1b6353ca-0756-43b7-9c73-4fc62f00cda8">
+    <DataSourceViewID>StudentInfoTables</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="3b322f3b-0a7c-44bf-85c4-13d42a812594">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="0b757d95-ee06-4982-a3e1-c9b4a6183beb">
+      <ID>STUDENT AIDM</ID>
+      <Name>STUDENT AIDM</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8c133c54-5bee-45a5-9584-223613587391">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0786fc54-de65-4d7e-94c9-4178bd386699">
+            <TableID>SEU_FactStudentInfo</TableID>
+            <ColumnID>STUDENT_AIDM</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="7b110ed0-f611-46b1-9580-88b707292af4">
+          <AttributeID>ID EXPIRY DATE</AttributeID>
+          <Name>ID EXPIRY DATE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9da013b7-9734-4fd8-a813-d39c0e1531ac">
+          <AttributeID>BIRTH DATE</AttributeID>
+          <Name>BIRTH DATE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9bf4acaa-589a-4e84-957b-d408b9051951">
+          <AttributeID>STUDENT STATUS SEQNO</AttributeID>
+          <Name>STUDENT STATUS SEQNO</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ca621474-bed7-42ad-a871-00a6ef58fb0d">
+          <AttributeID>CITIZEN CODE</AttributeID>
+          <Name>CITIZEN CODE</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="43a3691b-7616-40ac-ab3f-a77c5da43ab5">
+      <ID>ID EXPIRY DATE</ID>
+      <Name>ID EXPIRY DATE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9fbc15f3-a2bf-4af1-a17b-6a23e8dc1764">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c7abd214-3103-4cc8-a446-f627589b289a">
+            <TableID>SEU_FactStudentInfo</TableID>
+            <ColumnID>ID_EXPIRY_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9f4a507a-1447-4493-a3b1-8af72a890a3a">
+      <ID>BIRTH DATE</ID>
+      <Name>BIRTH DATE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="299c1f21-e5f6-4603-b8c1-27a4db49e2b5">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="487dc0dc-51df-4265-b10a-43fabc6b1dd1">
+            <TableID>SEU_FactStudentInfo</TableID>
+            <ColumnID>BIRTH_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d9531215-0cb7-496b-9cdf-c50d6e25b33b">
+      <ID>STUDENT STATUS SEQNO</ID>
+      <Name>STUDENT STATUS SEQNO</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7dd569ea-0c12-4ae8-b6ab-3934fd24aa5e">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d2b3da67-a2a2-4062-a63c-10a6715fceb8">
+            <TableID>SEU_FactStudentInfo</TableID>
+            <ColumnID>STUDENT_STATUS_SEQNO</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f8412909-15db-450a-a729-b29a66783d90">
+      <ID>CITIZEN CODE</ID>
+      <Name>CITIZEN CODE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="079031aa-df05-4b7d-b820-ea80bea7ad5e">
+          <DataType>WChar</DataType>
+          <DataSize>2</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f05fa4a2-61ce-4ea1-95e2-e07519606e02">
+            <TableID>SEU_FactStudentInfo</TableID>
+            <ColumnID>CITIZEN_CODE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

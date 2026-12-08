@@ -1,0 +1,316 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="0ed01b52-b14b-4e6a-8104-bebdc3d3c72b" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>StudentInfoTables</ID>
+  <Name>StudentInfoTables</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>sssynapsesqldatasource</DataSourceID>
+  <Schema>
+    <xs:schema id="StudentInfoTables" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="StudentInfoTables" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="be087f3b-f367-44d2-a656-e44ae8550c5e">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="SEU_DimCountry" msprop:design-time-name="4c0cfaf3-e4d8-4284-b192-e263d363c82c" msprop:DbTableName="DimCountry" msprop:FriendlyName="DimCountry" msprop:DbSchemaName="SEU" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="COUNTRY_ID" msprop:design-time-name="c7a5bc9c-2cf6-4f63-8e4a-d299407d3c6b" msprop:DbColumnName="COUNTRY_ID" msprop:FriendlyName="COUNTRY_ID" type="xs:decimal" />
+                  <xs:element name="COUNTRY_NAME" msprop:design-time-name="1e48ff76-70a7-453e-b8b4-8a3d48935661" msprop:DbColumnName="COUNTRY_NAME" msprop:FriendlyName="COUNTRY_NAME">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="75" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="COUNTRY_ISO_CODE" msprop:design-time-name="97226cf9-2c93-4db1-bc2c-758a9ed23cf4" msprop:DbColumnName="COUNTRY_ISO_CODE" msprop:FriendlyName="COUNTRY_ISO_CODE">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="2" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SURROGATE_ID" msprop:design-time-name="6e660d76-19ad-46e2-af43-5906e0b28e19" msprop:DbColumnName="SURROGATE_ID" msprop:FriendlyName="SURROGATE_ID" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="DATA_ORIGIN" msprop:design-time-name="19d4907e-aa08-4e98-a166-33a2d7bdc262" msprop:DbColumnName="DATA_ORIGIN" msprop:FriendlyName="DATA_ORIGIN" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="SEU_DimCurriculumDate" msprop:design-time-name="3019a7de-5199-48c7-9db7-c1431e282115" msprop:DbTableName="DimCurriculumDate" msprop:FriendlyName="DimCurriculumDate" msprop:DbSchemaName="SEU" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CURRICULUM_DATE_SEQNO" msprop:design-time-name="9335749d-029d-4e17-a2ae-8588307ae03e" msprop:DbColumnName="CURRICULUM_DATE_SEQNO" msprop:FriendlyName="CURRICULUM_DATE_SEQNO" type="xs:decimal" />
+                  <xs:element name="CURRICULUM_YEAR" msprop:design-time-name="ad6dd932-6b73-4e15-bc3e-f5b25b373c78" msprop:DbColumnName="CURRICULUM_YEAR" msprop:FriendlyName="CURRICULUM_YEAR" type="xs:decimal" />
+                  <xs:element name="CURRICULUM_QUARTER" msprop:design-time-name="070f0e39-1aa5-4295-b470-d2961ea753ea" msprop:DbColumnName="CURRICULUM_QUARTER" msprop:FriendlyName="CURRICULUM_QUARTER" type="xs:decimal" />
+                  <xs:element name="CURRICULUM_MONTH" msprop:design-time-name="69781c29-a17e-4e03-a613-163a772581da" msprop:DbColumnName="CURRICULUM_MONTH" msprop:FriendlyName="CURRICULUM_MONTH" type="xs:decimal" />
+                  <xs:element name="CURRICULUM_YEARWEEK" msprop:design-time-name="a5ab8a91-9d9b-462d-ad87-3400f981a8bd" msprop:DbColumnName="CURRICULUM_YEARWEEK" msprop:FriendlyName="CURRICULUM_YEARWEEK" type="xs:decimal" />
+                  <xs:element name="CURRICULUM_MONTHWEEK" msprop:design-time-name="2e8f6c45-096c-4de3-ab08-e37047e68b60" msprop:DbColumnName="CURRICULUM_MONTHWEEK" msprop:FriendlyName="CURRICULUM_MONTHWEEK" type="xs:decimal" />
+                  <xs:element name="CURRICULUM_DAY" msprop:design-time-name="072e36b8-d529-4a02-ae6b-fd4c8ae5df30" msprop:DbColumnName="CURRICULUM_DAY" msprop:FriendlyName="CURRICULUM_DAY" type="xs:decimal" />
+                  <xs:element name="CURRICULUM_DAY_NAME" msprop:design-time-name="37f207a4-2bdc-4819-a225-5cc0a324e7b3" msprop:DbColumnName="CURRICULUM_DAY_NAME" msprop:FriendlyName="CURRICULUM_DAY_NAME">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="15" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CURRICULUM_HIJRI_YEAR" msprop:design-time-name="a2f1e612-94b0-49ed-96d1-2413864d6f31" msprop:DbColumnName="CURRICULUM_HIJRI_YEAR" msprop:FriendlyName="CURRICULUM_HIJRI_YEAR" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="CURRICULUM_HIJRI_MONTH" msprop:design-time-name="663ced6f-6d01-4a2e-b16b-6d1d84eb5ef1" msprop:DbColumnName="CURRICULUM_HIJRI_MONTH" msprop:FriendlyName="CURRICULUM_HIJRI_MONTH" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="CURRICULUM_HIJRI_DAY" msprop:design-time-name="5575e088-1b6c-4ba2-9781-a74730013984" msprop:DbColumnName="CURRICULUM_HIJRI_DAY" msprop:FriendlyName="CURRICULUM_HIJRI_DAY" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="SURROGATE_ID" msprop:design-time-name="31215744-b154-4ac6-b809-2b99e4b0a0f8" msprop:DbColumnName="SURROGATE_ID" msprop:FriendlyName="SURROGATE_ID" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="DATA_ORIGIN" msprop:design-time-name="491879c6-634b-4e4a-b8b7-909dad5ea38f" msprop:DbColumnName="DATA_ORIGIN" msprop:FriendlyName="DATA_ORIGIN" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="SEU_DimStudentStatus" msprop:design-time-name="ea9d34b3-b798-42d5-b330-cf3a78db9054" msprop:DbTableName="DimStudentStatus" msprop:FriendlyName="DimStudentStatus" msprop:DbSchemaName="SEU" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="STUDENT_STATUS_SEQNO" msprop:design-time-name="f3052da8-8f7e-46e2-b58c-6f05dd4eb078" msprop:DbColumnName="STUDENT_STATUS_SEQNO" msprop:FriendlyName="STUDENT_STATUS_SEQNO" type="xs:decimal" />
+                  <xs:element name="STUDENT_STATUS_CODE" msprop:design-time-name="011153ea-3fc5-4136-8718-7e593819c0bb" msprop:DbColumnName="STUDENT_STATUS_CODE" msprop:FriendlyName="STUDENT_STATUS_CODE">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="STUDENT_STATUS_DESCRIPTION" msprop:design-time-name="5ce4ded9-a16f-48ff-a74a-1299192dade5" msprop:DbColumnName="STUDENT_STATUS_DESCRIPTION" msprop:FriendlyName="STUDENT_STATUS_DESCRIPTION" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="75" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SURROGATE_ID" msprop:design-time-name="9531d65d-095e-4d33-8af7-55ddf9b884d4" msprop:DbColumnName="SURROGATE_ID" msprop:FriendlyName="SURROGATE_ID" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="DATA_ORIGIN" msprop:design-time-name="162a1f94-701a-40db-9295-aa330d308bc3" msprop:DbColumnName="DATA_ORIGIN" msprop:FriendlyName="DATA_ORIGIN" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="SEU_FactStudentInfo" msprop:design-time-name="48d8ee4d-e6f4-4b98-923a-a0d4d4f56bbc" msprop:DbTableName="FactStudentInfo" msprop:FriendlyName="FactStudentInfo" msprop:DbSchemaName="SEU" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="STUDENT_AIDM" msprop:design-time-name="fc594304-4200-42cf-8ece-a6225e6228f1" msprop:DbColumnName="STUDENT_AIDM" msprop:FriendlyName="STUDENT_AIDM" type="xs:decimal" />
+                  <xs:element name="APPLICATION_SEQUENCE_NO" msprop:design-time-name="18185f74-3778-47f7-917f-f1abb75a9342" msprop:DbColumnName="APPLICATION_SEQUENCE_NO" msprop:FriendlyName="APPLICATION_SEQUENCE_NO" type="xs:decimal" />
+                  <xs:element name="COMPLETE_INDICATOR" msprop:design-time-name="d388c5aa-ba23-46c4-876e-e24e05689682" msprop:DbColumnName="COMPLETE_INDICATOR" msprop:FriendlyName="COMPLETE_INDICATOR" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ACTIVITY_DATE" msprop:design-time-name="18cf5778-5f44-4083-a0e9-86a2d8e3d789" msprop:DbColumnName="ACTIVITY_DATE" msprop:FriendlyName="ACTIVITY_DATE" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="COMPLETE_DATE" msprop:design-time-name="4a7610c3-5afb-44db-98c6-1e8f96260b8c" msprop:DbColumnName="COMPLETE_DATE" msprop:FriendlyName="COMPLETE_DATE" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="PERSON_PREFIX" msprop:design-time-name="0b477e67-d60b-4e88-aadb-b14064a97ed6" msprop:DbColumnName="PERSON_PREFIX" msprop:FriendlyName="PERSON_PREFIX" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FIRST_NAME" msprop:design-time-name="44b5042a-a3cc-4d93-9448-33f8a11b854b" msprop:DbColumnName="FIRST_NAME" msprop:FriendlyName="FIRST_NAME">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MIDDLE_NAME1" msprop:design-time-name="d0977893-1ce3-449e-94d0-40e20693a25e" msprop:DbColumnName="MIDDLE_NAME1" msprop:FriendlyName="MIDDLE_NAME1">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MIDDLE_NAME2" msprop:design-time-name="0b1df9e5-bea8-489b-b699-26361de61b66" msprop:DbColumnName="MIDDLE_NAME2" msprop:FriendlyName="MIDDLE_NAME2" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="LAST_NAME" msprop:design-time-name="1d3aacc9-0fec-46a3-8df3-ab587d5d1d78" msprop:DbColumnName="LAST_NAME" msprop:FriendlyName="LAST_NAME">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PERSON_SUFFIX" msprop:design-time-name="d57bd896-8f66-4524-a92f-ae70196e1777" msprop:DbColumnName="PERSON_SUFFIX" msprop:FriendlyName="PERSON_SUFFIX" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NICKNAME" msprop:design-time-name="19f46f17-947f-4638-9607-c98eb4c9c549" msprop:DbColumnName="NICKNAME" msprop:FriendlyName="NICKNAME" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="60" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ID_TYPE" msprop:design-time-name="0c09ef38-825f-4753-9334-dcd5319eb627" msprop:DbColumnName="ID_TYPE" msprop:FriendlyName="ID_TYPE" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ID_NUMBER" msprop:design-time-name="5f5eb4f3-3c01-43ab-9244-33775e5a80c9" msprop:DbColumnName="ID_NUMBER" msprop:FriendlyName="ID_NUMBER" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="GENDER" msprop:design-time-name="32e6546f-643c-4cf1-a697-be4ed79cd7d6" msprop:DbColumnName="GENDER" msprop:FriendlyName="GENDER" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="STUDENT_STATUS_SEQNO" msprop:design-time-name="650d1a92-8113-445a-9371-6aa0e7912703" msprop:DbColumnName="STUDENT_STATUS_SEQNO" msprop:FriendlyName="STUDENT_STATUS_SEQNO" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="ID_EXPIRY_DATE" msprop:design-time-name="55b90a5a-18d3-410b-8dd0-216e2be6551a" msprop:DbColumnName="ID_EXPIRY_DATE" msprop:FriendlyName="ID_EXPIRY_DATE" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="BIRTH_DATE" msprop:design-time-name="f6379611-6e40-471c-8b11-10e296c7f94d" msprop:DbColumnName="BIRTH_DATE" msprop:FriendlyName="BIRTH_DATE" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="MARITAL_CODE" msprop:design-time-name="f3ce102d-0e1d-4b55-b709-13c0c7c55c82" msprop:DbColumnName="MARITAL_CODE" msprop:FriendlyName="MARITAL_CODE" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ETHNIC_CODE" msprop:design-time-name="00464876-a551-429d-8ba6-cff9ade35793" msprop:DbColumnName="ETHNIC_CODE" msprop:FriendlyName="ETHNIC_CODE" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="2" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CITIZEN_CODE" msprop:design-time-name="70a22429-cdf2-415f-9165-76367a8bb9f2" msprop:DbColumnName="CITIZEN_CODE" msprop:FriendlyName="CITIZEN_CODE" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="2" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="BIRTH_STATE_CODE" msprop:design-time-name="705f93f1-ef8d-4d7e-81d1-d702874fb2ab" msprop:DbColumnName="BIRTH_STATE_CODE" msprop:FriendlyName="BIRTH_STATE_CODE" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="BIRTH_COUNTRY_CODE" msprop:design-time-name="19da7b24-9bf9-4580-ba00-e151fa683bf0" msprop:DbColumnName="BIRTH_COUNTRY_CODE" msprop:FriendlyName="BIRTH_COUNTRY_CODE" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="BIRTH_CITY_CODE" msprop:design-time-name="8d5173e6-bce7-4f42-8a9b-658b25929167" msprop:DbColumnName="BIRTH_CITY_CODE" msprop:FriendlyName="BIRTH_CITY_CODE" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SURROGATE_ID" msprop:design-time-name="79ab1095-5ab7-4f58-8699-cc30e2ea4279" msprop:DbColumnName="SURROGATE_ID" msprop:FriendlyName="SURROGATE_ID" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="PERSON_USER_ID" msprop:design-time-name="e659cdc7-d8d2-496d-a5cc-d30a069be567" msprop:DbColumnName="PERSON_USER_ID" msprop:FriendlyName="PERSON_USER_ID" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PERSON_DATA_ORGIN" msprop:design-time-name="c16b9ab2-512c-4fbe-b803-de859f2d441d" msprop:DbColumnName="PERSON_DATA_ORGIN" msprop:FriendlyName="PERSON_DATA_ORGIN" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//SEU_DimCountry" />
+          <xs:field xpath="COUNTRY_ISO_CODE" />
+        </xs:unique>
+        <xs:unique name="SEU_DimCurriculumDate_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//SEU_DimCurriculumDate" />
+          <xs:field xpath="CURRICULUM_DATE_SEQNO" />
+        </xs:unique>
+        <xs:unique name="SEU_DimStudentStatus_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//SEU_DimStudentStatus" />
+          <xs:field xpath="STUDENT_STATUS_SEQNO" />
+        </xs:unique>
+        <xs:unique name="SEU_FactStudentInfo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//SEU_FactStudentInfo" />
+          <xs:field xpath="STUDENT_AIDM" />
+        </xs:unique>
+        <xs:keyref name="FK_StudentInfo_Country_CITIZEN_CODE" refer="Constraint1">
+          <xs:selector xpath=".//SEU_FactStudentInfo" />
+          <xs:field xpath="CITIZEN_CODE" />
+        </xs:keyref>
+        <xs:keyref name="FK_StudentInfo_StudentStatus_STUDENT_STATUS_SEQNO" refer="SEU_DimStudentStatus_Constraint1">
+          <xs:selector xpath=".//SEU_FactStudentInfo" />
+          <xs:field xpath="STUDENT_STATUS_SEQNO" />
+        </xs:keyref>
+        <xs:keyref name="FK_StudentInfo_CurriculumDate_BIRTH_DATE" refer="SEU_DimCurriculumDate_Constraint1">
+          <xs:selector xpath=".//SEU_FactStudentInfo" />
+          <xs:field xpath="BIRTH_DATE" />
+        </xs:keyref>
+        <xs:keyref name="FK_StudentInfo_CurriculumDate_ID_EXPIRY_DATE" refer="SEU_DimCurriculumDate_Constraint1">
+          <xs:selector xpath=".//SEU_FactStudentInfo" />
+          <xs:field xpath="ID_EXPIRY_DATE" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <StudentInfoTables xmlns="" />
+  </Schema>
+</DataSourceView>

@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31911.196
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "SEU_Multidimensional_Project", "SEU_Multidimensional_Project.dwproj", "{F53404FA-64D3-4479-8A5B-EB36854FE0D5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F53404FA-64D3-4479-8A5B-EB36854FE0D5}.Development|Default.ActiveCfg = Development
+		{F53404FA-64D3-4479-8A5B-EB36854FE0D5}.Development|Default.Build.0 = Development
+		{F53404FA-64D3-4479-8A5B-EB36854FE0D5}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8ADF9F74-2E49-49C5-98C0-3ACC6DFB5AD6}
+	EndGlobalSection
+EndGlobal

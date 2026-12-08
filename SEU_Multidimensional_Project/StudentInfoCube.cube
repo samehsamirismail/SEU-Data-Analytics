@@ -1,0 +1,350 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="f45d38ff-3788-49c4-a341-369000852da2" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>StudentInfoCube</ID>
+  <Name>StudentInfoCube</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="9" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-8477" scrolltop="-1286" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="23453" y="11282" backcolor="2434342" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimCurriculumDate" left="115" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="5165" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00002d14000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="SEU_DimCurriculumDate" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimStudentStatus" left="7775" top="8566" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="5927" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000271700006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="SEU_DimStudentStatus" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimCountry" left="612" top="14800" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="4170" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004a1000006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="SEU_DimCountry" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactStudentInfo" left="20" top="7400" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="5355" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000eb14000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="SEU_FactStudentInfo" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="2298" top="4501" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_StudentInfo_CurriculumDate_ID_EXPIRY_DATE]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="4" sourceattachpoint="9" destattachpoint="8" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="2697" y="5000" />
+              <point x="2697" y="7400" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="2848" top="4501" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_StudentInfo_CurriculumDate_BIRTH_DATE]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="4" sourceattachpoint="11" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3247" y="5000" />
+              <point x="3247" y="7400" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="5075" top="9500" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_StudentInfo_StudentStatus_STUDENT_STATUS_SEQNO]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="4" sourceattachpoint="26" destattachpoint="27" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7775" y="9899" />
+              <point x="6575" y="9899" />
+              <point x="6575" y="9900" />
+              <point x="5375" y="9900" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="2298" top="12100" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_StudentInfo_Country_CITIZEN_CODE]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="4" sourceattachpoint="6" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="2697" y="14800" />
+              <point x="2697" y="12400" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-8477</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-1286</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>75</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="f9ef409d-1495-40a4-bc78-db055228b94e">
+      <ID>Dim Country</ID>
+      <Name>Dim Country</Name>
+      <DimensionID>Dim Country</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="847e04a7-5e06-4446-b099-177ced598b8e">
+          <AttributeID>COUNTRY ISO CODE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="50f98410-6997-49c4-a283-d71af8e9b20d">
+          <AttributeID>COUNTRY NAME</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="f371f85b-5dfd-44a6-bfd9-41648d395fb7">
+      <ID>Dim Curriculum Date</ID>
+      <Name>Dim Curriculum Date</Name>
+      <DimensionID>Dim Curriculum Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="2261b13c-0ab2-498c-9741-0b93630a7ae5">
+          <AttributeID>CURRICULUM DATE SEQNO</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1f702b87-db4c-4503-950d-68a8ac8636dc">
+          <AttributeID>CURRICULUM YEAR</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="474d053c-04ab-4927-96ec-4dcc95a9126f">
+          <AttributeID>CURRICULUM QUARTER</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="343f9b17-c8e6-4f0a-8392-9249c15bc5ea">
+          <AttributeID>CURRICULUM MONTH</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4bb02555-ad5c-4b65-913d-9f37299d559d">
+          <AttributeID>CURRICULUM YEARWEEK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a335bf35-bd56-43f3-9528-25cd16c186ff">
+          <AttributeID>CURRICULUM MONTHWEEK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8a42c4ca-2220-48fb-85a0-a5ff63cc0b0a">
+          <AttributeID>CURRICULUM DAY</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e22593b8-d3f3-4576-ada7-6ba5dc0e6d9c">
+          <AttributeID>CURRICULUM DAY NAME</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6bdc4dec-d9c7-4789-99b3-66a3a5ad1405">
+          <AttributeID>CURRICULUM HIJRI YEAR</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="70e30834-e222-460c-8cfb-cc16acf64128">
+          <AttributeID>CURRICULUM HIJRI MONTH</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f9f9333a-88af-4831-987b-a7fe98ab7a73">
+          <AttributeID>CURRICULUM HIJRI DAY</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="3ac1fcaa-d569-426d-bed4-be543afd7944">
+      <ID>Dim Student Status</ID>
+      <Name>Dim Student Status</Name>
+      <DimensionID>Dim Student Status</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="09b61acb-2824-4350-a4d7-a7cf816337ea">
+          <AttributeID>STUDENT STATUS SEQNO</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ea191538-e11f-4c62-acfc-627394ea1324">
+          <AttributeID>STUDENT STATUS DESCRIPTION</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="78625d50-9056-488a-8bd0-21f6187c4cf1">
+      <ID>Fact Student Info</ID>
+      <Name>Fact Student Info</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="cce3aa53-238d-4279-85f9-8b35ad5ea04f">
+          <ID>APPLICATION SEQUENCE NO</ID>
+          <Name>APPLICATION SEQUENCE NO</Name>
+          <Source dwd:design-time-name="bd829e16-5e2d-4120-87c8-8a69b5ec7c63">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="01e58eb3-ccbd-4ff6-9557-0e4c6f3a3809">
+              <TableID>SEU_FactStudentInfo</TableID>
+              <ColumnID>APPLICATION_SEQUENCE_NO</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="43b666da-e7f6-48ab-a12b-0b9a3eb14ded">
+          <ID>ID NUMBER</ID>
+          <Name>ID NUMBER</Name>
+          <Source dwd:design-time-name="aca2bc52-7855-4d40-993b-4063d633e164">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fa96745a-40fe-439b-8778-782c9fcd5221">
+              <TableID>SEU_FactStudentInfo</TableID>
+              <ColumnID>ID_NUMBER</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c955047e-bd76-4846-8565-599d407a7fb3">
+          <ID>SURROGATE ID - Fact Student Info</ID>
+          <Name>SURROGATE ID - Fact Student Info</Name>
+          <Source dwd:design-time-name="201045f1-2fc8-4019-afda-a98d50972d3e">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="4ffa7054-618e-496c-a2ad-dc5066e4be85">
+              <TableID>SEU_FactStudentInfo</TableID>
+              <ColumnID>SURROGATE_ID</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="db155c3d-7213-457b-853f-64a2873b3fa6">
+          <ID>Fact Student Info Count</ID>
+          <Name>Fact Student Info Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="6ca1f9c6-930a-43ca-8f85-8a4f43bde158">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="fa7f3ef1-2c2c-461d-8d61-7749a6ed85b2">
+              <TableID>SEU_FactStudentInfo</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="292d4f79-6f86-49b0-9524-439e76d210d6">
+          <CubeDimensionID>Dim Student Status</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="516bcb44-d3e0-472e-8310-58a18ce642b5">
+              <AttributeID>STUDENT STATUS SEQNO</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="7246fbed-f2e5-4f6b-8002-18014b606e7f">
+                  <DataType>Double</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1db68871-0e1c-4fbc-9780-4a98f48f20cf">
+                    <TableID>SEU_FactStudentInfo</TableID>
+                    <ColumnID>STUDENT_STATUS_SEQNO</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b409c196-5649-47fd-9c52-eb97fae7d3be">
+          <CubeDimensionID>Dim Country</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="815f458e-dbf7-4028-9414-c3ef767c5253">
+              <AttributeID>COUNTRY ISO CODE</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="39cc10c4-79d9-43ca-93de-873d3f908bd8">
+                  <DataType>WChar</DataType>
+                  <DataSize>2</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c8e18ac8-8f9d-4c11-8c6e-960792159e84">
+                    <TableID>SEU_FactStudentInfo</TableID>
+                    <ColumnID>CITIZEN_CODE</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="01a36548-6a4e-48b3-967c-04dc9722ad54">
+    <DataSourceViewID>StudentInfoTables</DataSourceViewID>
+  </Source>
+</Cube>
