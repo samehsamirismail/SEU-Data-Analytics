@@ -3,6 +3,1816 @@
   "compatibilityLevel": 1200,
   "model": {
     "culture": "en-US",
+    "dataSources": [
+      {
+        "name": "SEU Data Mart",
+        "connectionString": "Provider=SQLNCLI11;Data Source=sssynapsesqlserver.database.windows.net;Initial Catalog=sssynapsesqldatabase;Persist Security Info=False",
+        "impersonationMode": "impersonateServiceAccount"
+      }
+    ],
+    "tables": [
+      {
+        "name": "DimCountry",
+        "columns": [
+          {
+            "name": "COUNTRY_ID",
+            "dataType": "int64",
+            "sourceColumn": "COUNTRY_ID"
+          },
+          {
+            "name": "COUNTRY_NAME",
+            "dataType": "string",
+            "sourceColumn": "COUNTRY_NAME"
+          },
+          {
+            "name": "COUNTRY_ISO_CODE",
+            "dataType": "string",
+            "sourceColumn": "COUNTRY_ISO_CODE"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimCountry",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimCountry]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimStudentStatus",
+        "columns": [
+          {
+            "name": "STUDENT_STATUS_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_STATUS_SEQNO"
+          },
+          {
+            "name": "STUDENT_STATUS_CODE",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_STATUS_CODE"
+          },
+          {
+            "name": "STUDENT_STATUS_DESCRIPTION",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_STATUS_DESCRIPTION"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimStudentStatus",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimStudentStatus]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimRegistrationStatus",
+        "columns": [
+          {
+            "name": "REGISTRATION_STATUS_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "REGISTRATION_STATUS_SEQNO"
+          },
+          {
+            "name": "REGISTRATION_STATUS_DESCRIPTION",
+            "dataType": "string",
+            "sourceColumn": "REGISTRATION_STATUS_DESCRIPTION"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimRegistrationStatus",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimRegistrationStatus]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimProgram",
+        "columns": [
+          {
+            "name": "PROGRAM_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "PROGRAM_SEQNO"
+          },
+          {
+            "name": "PROGRAM_NAME",
+            "dataType": "string",
+            "sourceColumn": "PROGRAM_NAME"
+          },
+          {
+            "name": "PROGRAM_LEVEL",
+            "dataType": "string",
+            "sourceColumn": "PROGRAM_LEVEL"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimProgram",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimProgram]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimUniversityYear",
+        "columns": [
+          {
+            "name": "UNIVERSITY_YEAR_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "UNIVERSITY_YEAR_SEQNO"
+          },
+          {
+            "name": "UNIVERSITY_YEAR_NAME",
+            "dataType": "string",
+            "sourceColumn": "UNIVERSITY_YEAR_NAME"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimUniversityYear",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimUniversityYear]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimSemester",
+        "columns": [
+          {
+            "name": "SEMESTER_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "SEMESTER_SEQNO"
+          },
+          {
+            "name": "UNIVERSITY_YEAR_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "UNIVERSITY_YEAR_SEQNO"
+          },
+          {
+            "name": "SEMESTER_DESCRIPTION",
+            "dataType": "string",
+            "sourceColumn": "SEMESTER_DESCRIPTION"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimSemester",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimSemester]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimCollege",
+        "columns": [
+          {
+            "name": "COLLEGE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COLLEGE_SEQNO"
+          },
+          {
+            "name": "COLLEGE_NAME",
+            "dataType": "string",
+            "sourceColumn": "COLLEGE_NAME"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimCollege",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimCollege]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimBranch",
+        "columns": [
+          {
+            "name": "BRANCH_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "BRANCH_SEQNO"
+          },
+          {
+            "name": "BRANCH_NAME",
+            "dataType": "string",
+            "sourceColumn": "BRANCH_NAME"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimBranch",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimBranch]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimJobTitle",
+        "columns": [
+          {
+            "name": "JOB_TITLE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "JOB_TITLE_SEQNO"
+          },
+          {
+            "name": "JOB_TITLE_NAME",
+            "dataType": "string",
+            "sourceColumn": "JOB_TITLE_NAME"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimJobTitle",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimJobTitle]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimCourse",
+        "columns": [
+          {
+            "name": "COURSE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COURSE_SEQNO"
+          },
+          {
+            "name": "COURSE_NAME",
+            "dataType": "string",
+            "sourceColumn": "COURSE_NAME"
+          },
+          {
+            "name": "COURSE_CREDIT_HOURS",
+            "dataType": "int64",
+            "sourceColumn": "COURSE_CREDIT_HOURS"
+          },
+          {
+            "name": "COURSE_TEACHING_HOURS",
+            "dataType": "int64",
+            "sourceColumn": "COURSE_TEACHING_HOURS"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimCourse",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimCourse]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimGrade",
+        "columns": [
+          {
+            "name": "GRADE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "GRADE_SEQNO"
+          },
+          {
+            "name": "GRADE_NAME",
+            "dataType": "string",
+            "sourceColumn": "GRADE_NAME"
+          },
+          {
+            "name": "GRADE_RANGE",
+            "dataType": "string",
+            "sourceColumn": "GRADE_RANGE"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimGrade",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimGrade]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimSection",
+        "columns": [
+          {
+            "name": "SECTION_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "SECTION_SEQNO"
+          },
+          {
+            "name": "SECTION_DESCRIPTION",
+            "dataType": "string",
+            "sourceColumn": "SECTION_DESCRIPTION"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimSection",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimSection]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimScientificDepartment",
+        "columns": [
+          {
+            "name": "SCIENTIFIC_DEPARTMENT_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "SCIENTIFIC_DEPARTMENT_SEQNO"
+          },
+          {
+            "name": "SCIENTIFIC_DEPARTMENT_NAME",
+            "dataType": "string",
+            "sourceColumn": "SCIENTIFIC_DEPARTMENT_NAME"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimScientificDepartment",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimScientificDepartment]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimCurriculumDate",
+        "columns": [
+          {
+            "name": "CURRICULUM_DATE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_DATE_SEQNO"
+          },
+          {
+            "name": "CURRICULUM_YEAR",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_YEAR"
+          },
+          {
+            "name": "CURRICULUM_QUARTER",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_QUARTER"
+          },
+          {
+            "name": "CURRICULUM_MONTH",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_MONTH"
+          },
+          {
+            "name": "CURRICULUM_YEARWEEK",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_YEARWEEK"
+          },
+          {
+            "name": "CURRICULUM_MONTHWEEK",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_MONTHWEEK"
+          },
+          {
+            "name": "CURRICULUM_DAY",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_DAY"
+          },
+          {
+            "name": "CURRICULUM_DAY_NAME",
+            "dataType": "string",
+            "sourceColumn": "CURRICULUM_DAY_NAME"
+          },
+          {
+            "name": "CURRICULUM_HIJRI_YEAR",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_HIJRI_YEAR"
+          },
+          {
+            "name": "CURRICULUM_HIJRI_MONTH",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_HIJRI_MONTH"
+          },
+          {
+            "name": "CURRICULUM_HIJRI_DAY",
+            "dataType": "int64",
+            "sourceColumn": "CURRICULUM_HIJRI_DAY"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimCurriculumDate",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimCurriculumDate]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimCoursePrerequisites",
+        "columns": [
+          {
+            "name": "COURSE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COURSE_SEQNO"
+          },
+          {
+            "name": "PREREQUISITE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "PREREQUISITE_SEQNO"
+          },
+          {
+            "name": "MINIMUM_GRADE",
+            "dataType": "int64",
+            "sourceColumn": "MINIMUM_GRADE"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimCoursePrerequisites",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[DimCoursePrerequisites]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactInstructorInfo",
+        "columns": [
+          {
+            "name": "INSTRUCTOR_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "INSTRUCTOR_SEQNO"
+          },
+          {
+            "name": "PERSON_PREFIX",
+            "dataType": "string",
+            "sourceColumn": "PERSON_PREFIX"
+          },
+          {
+            "name": "FIRST_NAME",
+            "dataType": "string",
+            "sourceColumn": "FIRST_NAME"
+          },
+          {
+            "name": "MIDDLE_NAME1",
+            "dataType": "string",
+            "sourceColumn": "MIDDLE_NAME1"
+          },
+          {
+            "name": "MIDDLE_NAME2",
+            "dataType": "string",
+            "sourceColumn": "MIDDLE_NAME2"
+          },
+          {
+            "name": "LAST_NAME",
+            "dataType": "string",
+            "sourceColumn": "LAST_NAME"
+          },
+          {
+            "name": "PERSON_SUFFIX",
+            "dataType": "string",
+            "sourceColumn": "PERSON_SUFFIX"
+          },
+          {
+            "name": "NICKNAME",
+            "dataType": "string",
+            "sourceColumn": "NICKNAME"
+          },
+          {
+            "name": "BIRTH_DATE",
+            "dataType": "dateTime",
+            "sourceColumn": "BIRTH_DATE"
+          },
+          {
+            "name": "GENDER",
+            "dataType": "string",
+            "sourceColumn": "GENDER"
+          },
+          {
+            "name": "MARITAL_CODE",
+            "dataType": "string",
+            "sourceColumn": "MARITAL_CODE"
+          },
+          {
+            "name": "ETHNIC_CODE",
+            "dataType": "string",
+            "sourceColumn": "ETHNIC_CODE"
+          },
+          {
+            "name": "CITIZEN_CODE",
+            "dataType": "string",
+            "sourceColumn": "CITIZEN_CODE"
+          },
+          {
+            "name": "BIRTH_STATE_CODE",
+            "dataType": "string",
+            "sourceColumn": "BIRTH_STATE_CODE"
+          },
+          {
+            "name": "BIRTH_COUNTRY_CODE",
+            "dataType": "string",
+            "sourceColumn": "BIRTH_COUNTRY_CODE"
+          },
+          {
+            "name": "BIRTH_CITY_CODE",
+            "dataType": "string",
+            "sourceColumn": "BIRTH_CITY_CODE"
+          },
+          {
+            "name": "ID_NUMBER",
+            "dataType": "int64",
+            "sourceColumn": "ID_NUMBER"
+          },
+          {
+            "name": "ID_TYPE",
+            "dataType": "string",
+            "sourceColumn": "ID_TYPE"
+          },
+          {
+            "name": "ID_EXPIRY_DATE",
+            "dataType": "int64",
+            "sourceColumn": "ID_EXPIRY_DATE"
+          },
+          {
+            "name": "JOB_TITLE",
+            "dataType": "int64",
+            "sourceColumn": "JOB_TITLE"
+          },
+          {
+            "name": "CONTRACT_TYPE",
+            "dataType": "string",
+            "sourceColumn": "CONTRACT_TYPE"
+          },
+          {
+            "name": "UNIVERSITY_ID",
+            "dataType": "int64",
+            "sourceColumn": "UNIVERSITY_ID"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "STUDENT_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_USER_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactInstructorInfo",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactInstructorInfo]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactStudentInfo",
+        "columns": [
+          {
+            "name": "STUDENT_AIDM",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_AIDM"
+          },
+          {
+            "name": "APPLICATION_SEQUENCE_NO",
+            "dataType": "int64",
+            "sourceColumn": "APPLICATION_SEQUENCE_NO"
+          },
+          {
+            "name": "COMPLETE_INDICATOR",
+            "dataType": "string",
+            "sourceColumn": "COMPLETE_INDICATOR"
+          },
+          {
+            "name": "ACTIVITY_DATE",
+            "dataType": "dateTime",
+            "sourceColumn": "ACTIVITY_DATE"
+          },
+          {
+            "name": "COMPLETE_DATE",
+            "dataType": "dateTime",
+            "sourceColumn": "COMPLETE_DATE"
+          },
+          {
+            "name": "PERSON_PREFIX",
+            "dataType": "string",
+            "sourceColumn": "PERSON_PREFIX"
+          },
+          {
+            "name": "FIRST_NAME",
+            "dataType": "string",
+            "sourceColumn": "FIRST_NAME"
+          },
+          {
+            "name": "MIDDLE_NAME1",
+            "dataType": "string",
+            "sourceColumn": "MIDDLE_NAME1"
+          },
+          {
+            "name": "MIDDLE_NAME2",
+            "dataType": "string",
+            "sourceColumn": "MIDDLE_NAME2"
+          },
+          {
+            "name": "LAST_NAME",
+            "dataType": "string",
+            "sourceColumn": "LAST_NAME"
+          },
+          {
+            "name": "PERSON_SUFFIX",
+            "dataType": "string",
+            "sourceColumn": "PERSON_SUFFIX"
+          },
+          {
+            "name": "NICKNAME",
+            "dataType": "string",
+            "sourceColumn": "NICKNAME"
+          },
+          {
+            "name": "ID_TYPE",
+            "dataType": "string",
+            "sourceColumn": "ID_TYPE"
+          },
+          {
+            "name": "ID_NUMBER",
+            "dataType": "int64",
+            "sourceColumn": "ID_NUMBER"
+          },
+          {
+            "name": "GENDER",
+            "dataType": "string",
+            "sourceColumn": "GENDER"
+          },
+          {
+            "name": "STUDENT_STATUS_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_STATUS_SEQNO"
+          },
+          {
+            "name": "ID_EXPIRY_DATE",
+            "dataType": "int64",
+            "sourceColumn": "ID_EXPIRY_DATE"
+          },
+          {
+            "name": "BIRTH_DATE",
+            "dataType": "int64",
+            "sourceColumn": "BIRTH_DATE"
+          },
+          {
+            "name": "MARITAL_CODE",
+            "dataType": "string",
+            "sourceColumn": "MARITAL_CODE"
+          },
+          {
+            "name": "ETHNIC_CODE",
+            "dataType": "string",
+            "sourceColumn": "ETHNIC_CODE"
+          },
+          {
+            "name": "CITIZEN_CODE",
+            "dataType": "string",
+            "sourceColumn": "CITIZEN_CODE"
+          },
+          {
+            "name": "BIRTH_STATE_CODE",
+            "dataType": "string",
+            "sourceColumn": "BIRTH_STATE_CODE"
+          },
+          {
+            "name": "BIRTH_COUNTRY_CODE",
+            "dataType": "string",
+            "sourceColumn": "BIRTH_COUNTRY_CODE"
+          },
+          {
+            "name": "BIRTH_CITY_CODE",
+            "dataType": "string",
+            "sourceColumn": "BIRTH_CITY_CODE"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "PERSON_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "PERSON_USER_ID"
+          },
+          {
+            "name": "PERSON_DATA_ORGIN",
+            "dataType": "string",
+            "sourceColumn": "PERSON_DATA_ORGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactStudentInfo",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactStudentInfo]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactStudentRegistration",
+        "columns": [
+          {
+            "name": "STUDENT_REGISTRATION_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_REGISTRATION_SEQNO"
+          },
+          {
+            "name": "STUDENT_AIDM",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_AIDM"
+          },
+          {
+            "name": "REGISTRATION_STATUS",
+            "dataType": "int64",
+            "sourceColumn": "REGISTRATION_STATUS"
+          },
+          {
+            "name": "PROGRAM_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "PROGRAM_SEQNO"
+          },
+          {
+            "name": "SEMESTER_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "SEMESTER_SEQNO"
+          },
+          {
+            "name": "DROPOUT_INDICATOR",
+            "dataType": "string",
+            "sourceColumn": "DROPOUT_INDICATOR"
+          },
+          {
+            "name": "ACTIVITY_DATE",
+            "dataType": "dateTime",
+            "sourceColumn": "ACTIVITY_DATE"
+          },
+          {
+            "name": "UNIVERSITY_YEAR",
+            "dataType": "int64",
+            "sourceColumn": "UNIVERSITY_YEAR"
+          },
+          {
+            "name": "UNIVERSITY_ID",
+            "dataType": "int64",
+            "sourceColumn": "UNIVERSITY_ID"
+          },
+          {
+            "name": "COLLEGE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COLLEGE_SEQNO"
+          },
+          {
+            "name": "BRANCH_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "BRANCH_SEQNO"
+          },
+          {
+            "name": "REGISTRATION_DATE",
+            "dataType": "int64",
+            "sourceColumn": "REGISTRATION_DATE"
+          },
+          {
+            "name": "GRADUATION_DATE",
+            "dataType": "int64",
+            "sourceColumn": "GRADUATION_DATE"
+          },
+          {
+            "name": "DROPOUT_DATE",
+            "dataType": "int64",
+            "sourceColumn": "DROPOUT_DATE"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "STUDENT_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_USER_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactStudentRegistration",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactStudentRegistration]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Registered Students",
+            "expression": "DISTINCTCOUNT(FactStudentRegistration[STUDENT_AIDM])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Dropped Out Students",
+            "expression": "CALCULATE(DISTINCTCOUNT(FactStudentRegistration[STUDENT_AIDM]), FactStudentRegistration[DROPOUT_INDICATOR] = \"Y\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Retained Students",
+            "expression": "[Registered Students] - [Dropped Out Students]",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Dropout Rate",
+            "expression": "DIVIDE([Dropped Out Students], [Registered Students])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Retention Rate",
+            "expression": "1 - [Dropout Rate]",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Graduated Students",
+            "expression": "CALCULATE(DISTINCTCOUNT(FactStudentRegistration[STUDENT_AIDM]), FactStudentRegistration[GRADUATION_DATE] <> 0)",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "FactStudentCourse",
+        "columns": [
+          {
+            "name": "STUDENT_COURSE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_COURSE_SEQNO"
+          },
+          {
+            "name": "STUDENT_AIDM",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_AIDM"
+          },
+          {
+            "name": "INSTRUCTOR_COURSE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "INSTRUCTOR_COURSE_SEQNO"
+          },
+          {
+            "name": "PASS_GRADE",
+            "dataType": "int64",
+            "sourceColumn": "PASS_GRADE"
+          },
+          {
+            "name": "SUBSCRIBE_DATE",
+            "dataType": "int64",
+            "sourceColumn": "SUBSCRIBE_DATE"
+          },
+          {
+            "name": "START_DATE",
+            "dataType": "int64",
+            "sourceColumn": "START_DATE"
+          },
+          {
+            "name": "PASS_DATE",
+            "dataType": "int64",
+            "sourceColumn": "PASS_DATE"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "STUDENT_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_USER_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactStudentCourse",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactStudentCourse]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Course Registrations",
+            "expression": "COUNTROWS(FactStudentCourse)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Students in Courses",
+            "expression": "DISTINCTCOUNT(FactStudentCourse[STUDENT_AIDM])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "FactInstructorRegistration",
+        "columns": [
+          {
+            "name": "INSTRUCTOR_REGISTRATION_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "INSTRUCTOR_REGISTRATION_SEQNO"
+          },
+          {
+            "name": "INSTRUCTOR_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "INSTRUCTOR_SEQNO"
+          },
+          {
+            "name": "COLLEGE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COLLEGE_SEQNO"
+          },
+          {
+            "name": "BRANCH_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "BRANCH_SEQNO"
+          },
+          {
+            "name": "SCIENTIFIC_DEPARTMENT_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "SCIENTIFIC_DEPARTMENT_SEQNO"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "STUDENT_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_USER_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactInstructorRegistration",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactInstructorRegistration]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactStudentYearPass",
+        "columns": [
+          {
+            "name": "STUDENT_YEAR_PASS_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_YEAR_PASS_SEQNO"
+          },
+          {
+            "name": "STUDENT_AIDM",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_AIDM"
+          },
+          {
+            "name": "UNIVERSITY_YEAR",
+            "dataType": "int64",
+            "sourceColumn": "UNIVERSITY_YEAR"
+          },
+          {
+            "name": "START_DATE",
+            "dataType": "int64",
+            "sourceColumn": "START_DATE"
+          },
+          {
+            "name": "PASS_DATE",
+            "dataType": "int64",
+            "sourceColumn": "PASS_DATE"
+          },
+          {
+            "name": "PASS_GRADE",
+            "dataType": "int64",
+            "sourceColumn": "PASS_GRADE"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "STUDENT_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_USER_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactStudentYearPass",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactStudentYearPass]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Passed Students",
+            "expression": "DISTINCTCOUNT(FactStudentYearPass[STUDENT_AIDM])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "FactCourseOffer",
+        "columns": [
+          {
+            "name": "COURSE_OFFER_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COURSE_OFFER_SEQNO"
+          },
+          {
+            "name": "PROGRAM_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "PROGRAM_SEQNO"
+          },
+          {
+            "name": "COURSE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COURSE_SEQNO"
+          },
+          {
+            "name": "UNIVERSITY_YEAR_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "UNIVERSITY_YEAR_SEQNO"
+          },
+          {
+            "name": "SEMESTER_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "SEMESTER_SEQNO"
+          },
+          {
+            "name": "COLLEGE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COLLEGE_SEQNO"
+          },
+          {
+            "name": "BRANCH_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "BRANCH_SEQNO"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "STUDENT_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_USER_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactCourseOffer",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactCourseOffer]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactInstructorCourse",
+        "columns": [
+          {
+            "name": "INSTRUCTOR_COURSE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "INSTRUCTOR_COURSE_SEQNO"
+          },
+          {
+            "name": "COURSE_OFFER_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "COURSE_OFFER_SEQNO"
+          },
+          {
+            "name": "INSTRUCTOR_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "INSTRUCTOR_SEQNO"
+          },
+          {
+            "name": "SECTION_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "SECTION_SEQNO"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "STUDENT_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_USER_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactInstructorCourse",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactInstructorCourse]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Sections Taught",
+            "expression": "COUNTROWS(FactInstructorCourse)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Instructors Teaching",
+            "expression": "DISTINCTCOUNT(FactInstructorCourse[INSTRUCTOR_SEQNO])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Teaching Hours",
+            "expression": "SUMX(FactInstructorCourse, RELATED(DimCourse[COURSE_TEACHING_HOURS]))",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Students per Instructor",
+            "expression": "DIVIDE([Students in Courses], [Instructors Teaching])",
+            "formatString": "#,0.0"
+          }
+        ]
+      },
+      {
+        "name": "FactStudentAttendance",
+        "columns": [
+          {
+            "name": "STUDENT_ATTENDANCE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_ATTENDANCE_SEQNO"
+          },
+          {
+            "name": "STUDENT_COURSE_SEQNO",
+            "dataType": "int64",
+            "sourceColumn": "STUDENT_COURSE_SEQNO"
+          },
+          {
+            "name": "SESSION_DATE",
+            "dataType": "int64",
+            "sourceColumn": "SESSION_DATE"
+          },
+          {
+            "name": "ATTENDED_INDICATOR",
+            "dataType": "string",
+            "sourceColumn": "ATTENDED_INDICATOR"
+          },
+          {
+            "name": "SURROGATE_ID",
+            "dataType": "int64",
+            "sourceColumn": "SURROGATE_ID"
+          },
+          {
+            "name": "STUDENT_USER_ID",
+            "dataType": "string",
+            "sourceColumn": "STUDENT_USER_ID"
+          },
+          {
+            "name": "DATA_ORIGIN",
+            "dataType": "string",
+            "sourceColumn": "DATA_ORIGIN"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactStudentAttendance",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": "SELECT * FROM [SEU].[FactStudentAttendance]",
+              "dataSource": "SEU Data Mart"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Class Sessions",
+            "expression": "COUNTROWS(FactStudentAttendance)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Attended Sessions",
+            "expression": "CALCULATE(COUNTROWS(FactStudentAttendance), FactStudentAttendance[ATTENDED_INDICATOR] = \"Y\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Attendance Rate",
+            "expression": "DIVIDE([Attended Sessions], [Class Sessions])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Attending Students",
+            "expression": "CALCULATE(DISTINCTCOUNT(FactStudentCourse[STUDENT_AIDM]), FILTER(FactStudentAttendance, FactStudentAttendance[ATTENDED_INDICATOR] = \"Y\"))",
+            "formatString": "#,0"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "FactStudentRegistration_REGISTRATION_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "REGISTRATION_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO"
+      },
+      {
+        "name": "FactStudentCourse_START_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentCourse",
+        "fromColumn": "START_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO"
+      },
+      {
+        "name": "FactStudentYearPass_PASS_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentYearPass",
+        "fromColumn": "PASS_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO"
+      },
+      {
+        "name": "DimSemester_UNIVERSITY_YEAR_SEQNO_DimUniversityYear",
+        "fromTable": "DimSemester",
+        "fromColumn": "UNIVERSITY_YEAR_SEQNO",
+        "toTable": "DimUniversityYear",
+        "toColumn": "UNIVERSITY_YEAR_SEQNO"
+      },
+      {
+        "name": "DimCoursePrerequisites_COURSE_SEQNO_DimCourse",
+        "fromTable": "DimCoursePrerequisites",
+        "fromColumn": "COURSE_SEQNO",
+        "toTable": "DimCourse",
+        "toColumn": "COURSE_SEQNO"
+      },
+      {
+        "name": "DimCoursePrerequisites_PREREQUISITE_SEQNO_DimCourse",
+        "fromTable": "DimCoursePrerequisites",
+        "fromColumn": "PREREQUISITE_SEQNO",
+        "toTable": "DimCourse",
+        "toColumn": "COURSE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactInstructorInfo_JOB_TITLE_DimJobTitle",
+        "fromTable": "FactInstructorInfo",
+        "fromColumn": "JOB_TITLE",
+        "toTable": "DimJobTitle",
+        "toColumn": "JOB_TITLE_SEQNO"
+      },
+      {
+        "name": "FactStudentInfo_STUDENT_STATUS_SEQNO_DimStudentStatus",
+        "fromTable": "FactStudentInfo",
+        "fromColumn": "STUDENT_STATUS_SEQNO",
+        "toTable": "DimStudentStatus",
+        "toColumn": "STUDENT_STATUS_SEQNO"
+      },
+      {
+        "name": "FactStudentRegistration_STUDENT_AIDM_FactStudentInfo",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "STUDENT_AIDM",
+        "toTable": "FactStudentInfo",
+        "toColumn": "STUDENT_AIDM"
+      },
+      {
+        "name": "FactStudentRegistration_REGISTRATION_STATUS_DimRegistrationStatus",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "REGISTRATION_STATUS",
+        "toTable": "DimRegistrationStatus",
+        "toColumn": "REGISTRATION_STATUS_SEQNO"
+      },
+      {
+        "name": "FactStudentRegistration_PROGRAM_SEQNO_DimProgram",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "PROGRAM_SEQNO",
+        "toTable": "DimProgram",
+        "toColumn": "PROGRAM_SEQNO"
+      },
+      {
+        "name": "FactStudentRegistration_SEMESTER_SEQNO_DimSemester",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "SEMESTER_SEQNO",
+        "toTable": "DimSemester",
+        "toColumn": "SEMESTER_SEQNO"
+      },
+      {
+        "name": "FactStudentRegistration_UNIVERSITY_YEAR_DimUniversityYear",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "UNIVERSITY_YEAR",
+        "toTable": "DimUniversityYear",
+        "toColumn": "UNIVERSITY_YEAR_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactStudentRegistration_COLLEGE_SEQNO_DimCollege",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "COLLEGE_SEQNO",
+        "toTable": "DimCollege",
+        "toColumn": "COLLEGE_SEQNO"
+      },
+      {
+        "name": "FactStudentRegistration_BRANCH_SEQNO_DimBranch",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "BRANCH_SEQNO",
+        "toTable": "DimBranch",
+        "toColumn": "BRANCH_SEQNO"
+      },
+      {
+        "name": "FactStudentRegistration_GRADUATION_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "GRADUATION_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactStudentRegistration_DROPOUT_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentRegistration",
+        "fromColumn": "DROPOUT_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactStudentCourse_STUDENT_AIDM_FactStudentInfo",
+        "fromTable": "FactStudentCourse",
+        "fromColumn": "STUDENT_AIDM",
+        "toTable": "FactStudentInfo",
+        "toColumn": "STUDENT_AIDM"
+      },
+      {
+        "name": "FactStudentCourse_PASS_GRADE_DimGrade",
+        "fromTable": "FactStudentCourse",
+        "fromColumn": "PASS_GRADE",
+        "toTable": "DimGrade",
+        "toColumn": "GRADE_SEQNO"
+      },
+      {
+        "name": "FactStudentCourse_SUBSCRIBE_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentCourse",
+        "fromColumn": "SUBSCRIBE_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactStudentCourse_PASS_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentCourse",
+        "fromColumn": "PASS_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactInstructorRegistration_INSTRUCTOR_SEQNO_FactInstructorInfo",
+        "fromTable": "FactInstructorRegistration",
+        "fromColumn": "INSTRUCTOR_SEQNO",
+        "toTable": "FactInstructorInfo",
+        "toColumn": "INSTRUCTOR_SEQNO"
+      },
+      {
+        "name": "FactInstructorRegistration_COLLEGE_SEQNO_DimCollege",
+        "fromTable": "FactInstructorRegistration",
+        "fromColumn": "COLLEGE_SEQNO",
+        "toTable": "DimCollege",
+        "toColumn": "COLLEGE_SEQNO"
+      },
+      {
+        "name": "FactInstructorRegistration_BRANCH_SEQNO_DimBranch",
+        "fromTable": "FactInstructorRegistration",
+        "fromColumn": "BRANCH_SEQNO",
+        "toTable": "DimBranch",
+        "toColumn": "BRANCH_SEQNO"
+      },
+      {
+        "name": "FactInstructorRegistration_SCIENTIFIC_DEPARTMENT_SEQNO_DimScientificDepartment",
+        "fromTable": "FactInstructorRegistration",
+        "fromColumn": "SCIENTIFIC_DEPARTMENT_SEQNO",
+        "toTable": "DimScientificDepartment",
+        "toColumn": "SCIENTIFIC_DEPARTMENT_SEQNO"
+      },
+      {
+        "name": "FactStudentYearPass_STUDENT_AIDM_FactStudentInfo",
+        "fromTable": "FactStudentYearPass",
+        "fromColumn": "STUDENT_AIDM",
+        "toTable": "FactStudentInfo",
+        "toColumn": "STUDENT_AIDM"
+      },
+      {
+        "name": "FactStudentYearPass_UNIVERSITY_YEAR_DimUniversityYear",
+        "fromTable": "FactStudentYearPass",
+        "fromColumn": "UNIVERSITY_YEAR",
+        "toTable": "DimUniversityYear",
+        "toColumn": "UNIVERSITY_YEAR_SEQNO"
+      },
+      {
+        "name": "FactStudentYearPass_START_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentYearPass",
+        "fromColumn": "START_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactStudentYearPass_PASS_GRADE_DimGrade",
+        "fromTable": "FactStudentYearPass",
+        "fromColumn": "PASS_GRADE",
+        "toTable": "DimGrade",
+        "toColumn": "GRADE_SEQNO"
+      },
+      {
+        "name": "FactCourseOffer_COURSE_SEQNO_DimCourse",
+        "fromTable": "FactCourseOffer",
+        "fromColumn": "COURSE_SEQNO",
+        "toTable": "DimCourse",
+        "toColumn": "COURSE_SEQNO"
+      },
+      {
+        "name": "FactCourseOffer_PROGRAM_SEQNO_DimProgram",
+        "fromTable": "FactCourseOffer",
+        "fromColumn": "PROGRAM_SEQNO",
+        "toTable": "DimProgram",
+        "toColumn": "PROGRAM_SEQNO"
+      },
+      {
+        "name": "FactCourseOffer_SEMESTER_SEQNO_DimSemester",
+        "fromTable": "FactCourseOffer",
+        "fromColumn": "SEMESTER_SEQNO",
+        "toTable": "DimSemester",
+        "toColumn": "SEMESTER_SEQNO"
+      },
+      {
+        "name": "FactCourseOffer_UNIVERSITY_YEAR_SEQNO_DimUniversityYear",
+        "fromTable": "FactCourseOffer",
+        "fromColumn": "UNIVERSITY_YEAR_SEQNO",
+        "toTable": "DimUniversityYear",
+        "toColumn": "UNIVERSITY_YEAR_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactCourseOffer_COLLEGE_SEQNO_DimCollege",
+        "fromTable": "FactCourseOffer",
+        "fromColumn": "COLLEGE_SEQNO",
+        "toTable": "DimCollege",
+        "toColumn": "COLLEGE_SEQNO"
+      },
+      {
+        "name": "FactCourseOffer_BRANCH_SEQNO_DimBranch",
+        "fromTable": "FactCourseOffer",
+        "fromColumn": "BRANCH_SEQNO",
+        "toTable": "DimBranch",
+        "toColumn": "BRANCH_SEQNO"
+      },
+      {
+        "name": "FactInstructorCourse_COURSE_OFFER_SEQNO_FactCourseOffer",
+        "fromTable": "FactInstructorCourse",
+        "fromColumn": "COURSE_OFFER_SEQNO",
+        "toTable": "FactCourseOffer",
+        "toColumn": "COURSE_OFFER_SEQNO"
+      },
+      {
+        "name": "FactInstructorCourse_INSTRUCTOR_SEQNO_FactInstructorInfo",
+        "fromTable": "FactInstructorCourse",
+        "fromColumn": "INSTRUCTOR_SEQNO",
+        "toTable": "FactInstructorInfo",
+        "toColumn": "INSTRUCTOR_SEQNO"
+      },
+      {
+        "name": "FactInstructorCourse_SECTION_SEQNO_DimSection",
+        "fromTable": "FactInstructorCourse",
+        "fromColumn": "SECTION_SEQNO",
+        "toTable": "DimSection",
+        "toColumn": "SECTION_SEQNO"
+      },
+      {
+        "name": "FactStudentCourse_INSTRUCTOR_COURSE_SEQNO_FactInstructorCourse",
+        "fromTable": "FactStudentCourse",
+        "fromColumn": "INSTRUCTOR_COURSE_SEQNO",
+        "toTable": "FactInstructorCourse",
+        "toColumn": "INSTRUCTOR_COURSE_SEQNO"
+      },
+      {
+        "name": "FactStudentAttendance_STUDENT_COURSE_SEQNO_FactStudentCourse",
+        "fromTable": "FactStudentAttendance",
+        "fromColumn": "STUDENT_COURSE_SEQNO",
+        "toTable": "FactStudentCourse",
+        "toColumn": "STUDENT_COURSE_SEQNO"
+      },
+      {
+        "name": "FactStudentAttendance_SESSION_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentAttendance",
+        "fromColumn": "SESSION_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactStudentInfo_ID_EXPIRY_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentInfo",
+        "fromColumn": "ID_EXPIRY_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactStudentInfo_BIRTH_DATE_DimCurriculumDate",
+        "fromTable": "FactStudentInfo",
+        "fromColumn": "BIRTH_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactStudentInfo_CITIZEN_CODE_DimCountry",
+        "fromTable": "FactStudentInfo",
+        "fromColumn": "CITIZEN_CODE",
+        "toTable": "DimCountry",
+        "toColumn": "COUNTRY_ISO_CODE"
+      },
+      {
+        "name": "FactInstructorInfo_ID_EXPIRY_DATE_DimCurriculumDate",
+        "fromTable": "FactInstructorInfo",
+        "fromColumn": "ID_EXPIRY_DATE",
+        "toTable": "DimCurriculumDate",
+        "toColumn": "CURRICULUM_DATE_SEQNO",
+        "isActive": false
+      },
+      {
+        "name": "FactInstructorInfo_CITIZEN_CODE_DimCountry",
+        "fromTable": "FactInstructorInfo",
+        "fromColumn": "CITIZEN_CODE",
+        "toTable": "DimCountry",
+        "toColumn": "COUNTRY_ISO_CODE",
+        "isActive": false
+      }
+    ],
     "annotations": [
       {
         "name": "ClientCompatibilityLevel",
